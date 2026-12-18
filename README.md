@@ -10,3 +10,4 @@ wordt de score opgeslagen en worden de drie hoogste scores met de namen van de
 spelers weergegeven op een OLED-scherm dat met de microcontroller is verbonden.
 
 In master staat al mijn code.
+Enkele kleine deeltjes zijn door AI gegenereerd en door mij af en toe wat aangepast omdat ik niet wist hoe ik het moest doen of doordat ik teveel errors had.
