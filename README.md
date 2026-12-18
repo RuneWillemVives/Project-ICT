@@ -8,3 +8,5 @@ De huidige score wordt tijdens het spelen in binaire vorm weergegeven op de 8
 ingebouwde leds van de Nucleo Extension Shield van de microcontroller. Aan het einde 
 wordt de score opgeslagen en worden de drie hoogste scores met de namen van de 
 spelers weergegeven op een OLED-scherm dat met de microcontroller is verbonden.
+
+In master staat al mijn code.
